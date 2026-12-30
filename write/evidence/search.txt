@@ -1,0 +1,11 @@
+28 ps plateau 100 mV
+  no certificate, storage separation failed
+29 ps plateau 100 mV
+  stored kept 52789 contacts 129061 H 520 1290 L -290 300
+  end kept 1201 contacts 3731 H 650 1170 L -130 190
+30 ps plateau 100 mV
+  stored kept 49190 contacts 125988 H 550 1290 L -290 290
+  end kept 1102 contacts 3653 H 680 1170 L -130 180
+adverse invariant 320 mV
+  trap kept 29066 contacts 27576 H 650 1140 L -70 270
+PASS search controls

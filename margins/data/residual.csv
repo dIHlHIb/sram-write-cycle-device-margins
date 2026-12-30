@@ -1,0 +1,6 @@
+quantity,unit,lower,upper
+qH,fC,-0.300,0.080
+qL,fC,-0.372494,0.079314
+qH_plat,fC,-0.300,-0.197
+qL_plat,fC,-0.372494,-0.206625
+I_at_clip,mA,0,0.769066387

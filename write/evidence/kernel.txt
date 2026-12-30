@@ -1,0 +1,115 @@
+Checking ledger
+free records 320474 H -290 1300 L -290 1320 mV
+stored records 49190 H 550 1290 L -290 290 mV
+end records 1102 H 680 1170 L -130 180 mV
+write N 30 ps, low 100 mV, chart step 10 mV, diagonal >= 1879167 micro-fF, contacts 719646 margin >= 50 nA
+first joint crossing lower bound 2520 fs (exact sum rounded down)
+trap records 29066 H 650 1140 L -70 270 mV
+trap N 0 ps, low 320 mV, chart step 10 mV, diagonal >= 2116505 micro-fF, contacts 27576 margin >= 63 nA
+inversion micro-fF 1775715 93204928 idle 860 1140 -120 120
+Cmin Cmax cross idle 140392377/1000000 90134407/500000 45927/6250000 272223/1000000
+free current slack nA 2738963 charge slack micro-fC 1264906
+setup slack micro-fC 559143
+later setup, restore, final hold slacks micro-fC 278662 2590887 1374
+high current slack nA 1170555 charge slack micro-fC 1755718
+low current slack nA 1484622 charge slack micro-fC 1531673
+PASS finite driver 33/10 mA 100 mS 51 ps
+PASS 55 ps storage return, contacts 176737
+high rate 34111/200000 charge margin 143740929/200000000
+low rate 242311/500000 charge margin 98931929/200000000
+both rate 2013/40000 charge margin 143104929/200000000
+free rate 1738963/1000000 charge margin 45578529/200000000
+setup 78 154378251/125000000
+setup 82 7607439/4000000
+recharge 114 51138191/4000000
+recharge 49 1420146521/20000000
+PASS first-order 1.08 ps, cap 2.3 mA, gain 460 mS
+Checking Write
+lean 0.03 s
+lean 0.40 s
+'Write.noTouch' depends on axioms: [propext, Quot.sound]
+'Write.Segment.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Write.Segment.storage' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Sequence
+lean 0.03 s
+lean 0.16 s
+'Write.along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Write.write' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Write.relabel' does not depend on any axioms
+Checking Receipt
+lean 0.03 s
+lean 0.18 s
+'Write.verified' depends on axioms: [propext, Quot.sound]
+Checking Result
+lean 0.03 s
+free records 320474 H -290 1300 L -290 1320 mV
+stored records 49190 H 550 1290 L -290 290 mV
+end records 1102 H 680 1170 L -130 180 mV
+write N 30 ps, low 100 mV, chart step 10 mV, diagonal >= 1879167 micro-fF, contacts 719646 margin >= 50 nA
+first joint crossing lower bound 2520 fs (exact sum rounded down)
+trap records 29066 H 650 1140 L -70 270 mV
+trap N 0 ps, low 320 mV, chart step 10 mV, diagonal >= 2116505 micro-fF, contacts 27576 margin >= 63 nA
+inversion micro-fF 1775715 93204928 idle 860 1140 -120 120
+Cmin Cmax cross idle 140392377/1000000 90134407/500000 45927/6250000 272223/1000000
+free current slack nA 2738963 charge slack micro-fC 1264906
+setup slack micro-fC 559143
+later setup, restore, final hold slacks micro-fC 278662 2590887 1374
+high current slack nA 1170555 charge slack micro-fC 1755718
+low current slack nA 1484622 charge slack micro-fC 1531673
+PASS finite driver 33/10 mA 100 mS 51 ps
+PASS 55 ps storage return, contacts 176737
+high rate 34111/200000 charge margin 143740929/200000000
+low rate 242311/500000 charge margin 98931929/200000000
+both rate 2013/40000 charge margin 143104929/200000000
+free rate 1738963/1000000 charge margin 45578529/200000000
+setup 78 154378251/125000000
+setup 82 7607439/4000000
+recharge 114 51138191/4000000
+recharge 49 1420146521/20000000
+PASS first-order 1.08 ps, cap 2.3 mA, gain 460 mS
+lean 2.32 s
+'Write.Instance.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Write.Instance.adverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Write.Instance.length' does not depend on any axioms
+'Write.Instance.exchanged' depends on axioms: [propext, Quot.sound]
+'Write.Instance.atEnd_sign' does not depend on any axioms
+'Write.Instance.opening' depends on axioms: [propext, Quot.sound]
+'Write.Instance.plateau' depends on axioms: [propext, Quot.sound]
+'Write.Instance.reuse' depends on axioms: [propext, Quot.sound]
+Checking CoolA
+lean 0.03 s
+lean 1.62 s
+'Write.Instance.checksCoolA' depends on axioms: [propext, Quot.sound]
+'Write.Instance.lengthCoolA' does not depend on any axioms
+Checking CoolB
+lean 0.03 s
+lean 1.33 s
+'Write.Instance.checksCoolB' depends on axioms: [propext, Quot.sound]
+'Write.Instance.lengthCoolB' does not depend on any axioms
+Checking Cycle
+lean 0.03 s
+lean 0.20 s
+'Write.Instance.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Write.Instance.offRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Drive
+lean 0.03 s
+lean 0.20 s
+'Write.Drive.slopes' does not depend on any axioms
+'Write.Drive.margins' does not depend on any axioms
+'Write.Drive.first' does not depend on any axioms
+'Write.Drive.later' does not depend on any axioms
+'Write.Drive.recharge' does not depend on any axioms
+'Write.Drive.exclude' depends on axioms: [propext, Quot.sound]
+'Write.Drive.noMiss' depends on axioms: [propext]
+Checking Half
+lean 0.03 s
+lean 0.67 s
+'Write.Instance.halfSelected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Write.Instance.otherPort' does not depend on any axioms
+Checking Lag
+lean 0.03 s
+lean 0.12 s
+'Write.Drive.allGuards' does not depend on any axioms
+'Write.Drive.timing' does not depend on any axioms
+peak child RSS bytes 602521600
+PASS ledger, Write, Sequence, Receipt, Result, CoolA, CoolB, Cycle, Drive, Half, Lag

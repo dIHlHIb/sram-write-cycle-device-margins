@@ -1,0 +1,53 @@
+inverters box_evals 56804
+idle min diagonal slacks storage 2.38106 line/device 0.796385
+ports box_evals 70967
+active min diagonal slacks storage 2.38106 line/device 0.412732
+ports box_evals 321130
+port pairs times voltage tiles 12720
+port pairs times voltage tiles 1806240
+initial |z| 0.009869777 0.01436211 fC, DC inward margin 0.00054991 mA
+selected   kept 344393 drift_checks 693292 min_margin 0.00021740576 mA x [-0.165,0.235] y [-0.095,0.32]
+idle 0     kept 2518 drift_checks 9569 min_margin 0.0002239108 mA x [-0.06,0.235] y [-0.095,0.195]
+idle 1     kept 1820 drift_checks 7237 min_margin 0.00060111652 mA x [-0.06,0.215] y [-0.08,0.155]
+idle 2     kept 1371 drift_checks 5998 min_margin 3.4546326e-05 mA x [-0.06,0.19] y [-0.065,0.125]
+idle 3     kept 1026 drift_checks 4905 min_margin 0.00028897294 mA x [-0.06,0.165] y [-0.055,0.11]
+idle 4     kept 791 drift_checks 3792 min_margin 0.0010304391 mA x [-0.06,0.14] y [-0.055,0.09]
+idle 5     kept 656 drift_checks 3377 min_margin 0.00030445578 mA x [-0.06,0.125] y [-0.05,0.08]
+idle 6     kept 559 drift_checks 3094 min_margin 0.00075214863 mA x [-0.06,0.115] y [-0.05,0.07]
+idle 7     kept 474 drift_checks 2770 min_margin 5.3659686e-05 mA x [-0.055,0.1] y [-0.05,0.06]
+idle 8     kept 415 drift_checks 2539 min_margin 5.3659686e-05 mA x [-0.055,0.09] y [-0.05,0.06]
+idle 9     kept 377 drift_checks 2452 min_margin 5.3659686e-05 mA x [-0.055,0.085] y [-0.05,0.055]
+idle 10    kept 336 drift_checks 2263 min_margin 5.3659686e-05 mA x [-0.055,0.075] y [-0.045,0.05]
+idle 11    kept 308 drift_checks 2175 min_margin 0.00013685772 mA x [-0.055,0.07] y [-0.045,0.05]
+idle 12    kept 286 drift_checks 2085 min_margin 4.1738172e-05 mA x [-0.055,0.07] y [-0.045,0.05]
+idle 13    kept 273 drift_checks 2071 min_margin 4.1738172e-05 mA x [-0.05,0.065] y [-0.045,0.045]
+idle 14    kept 260 drift_checks 2004 min_margin 4.1738172e-05 mA x [-0.05,0.065] y [-0.045,0.045]
+idle 15    kept 249 drift_checks 1979 min_margin 0.00037080386 mA x [-0.05,0.06] y [-0.045,0.045]
+ready      kept 242 drift_checks 1897 min_margin 0.0013373664 mA x [-0.05,0.055] y [-0.045,0.045]
+port pairs times voltage tiles 12720
+load records 344393 a=514/1000 b=166/1000 J [-0.183860330,0.769066387] mA
+signal records 37711 a=522/1000 b=0/1000 J [0.531360804,0.853338305] mA
+initial_fast records 2366 a=502/1000 b=18/1000 J [0.654137754,0.828326541] mA
+fast 0     kept 2316 drift_checks 8283 min_margin 0.00056061065 mA x [-0.165,0.12] y [0,0.32]
+fast 1     kept 1720 drift_checks 6337 min_margin 0.0024823622 mA x [-0.155,0.11] y [0,0.31]
+fast 2     kept 1352 drift_checks 5147 min_margin 0.0026632303 mA x [-0.145,0.105] y [0,0.3]
+fast 3     kept 1108 drift_checks 4235 min_margin 0.00018268766 mA x [-0.125,0.095] y [0,0.295]
+fast 4     kept 965 drift_checks 3915 min_margin 0.00012461801 mA x [-0.115,0.095] y [0,0.29]
+fast 5     kept 851 drift_checks 3622 min_margin 0.0005190562 mA x [-0.105,0.09] y [0,0.29]
+fast 6     kept 750 drift_checks 3249 min_margin 3.6504557e-05 mA x [-0.095,0.085] y [0,0.285]
+fast 7     kept 693 drift_checks 3177 min_margin 0.00043024485 mA x [-0.09,0.08] y [0,0.285]
+fast 8     kept 647 drift_checks 3092 min_margin 0.00079133154 mA x [-0.085,0.08] y [0,0.285]
+fast 9     kept 604 drift_checks 2954 min_margin 0.00054223586 mA x [-0.08,0.08] y [0,0.285]
+fast 10    kept 571 drift_checks 2869 min_margin 0.00010772009 mA x [-0.08,0.075] y [0,0.285]
+fast 11    kept 545 drift_checks 2826 min_margin 0.00015488798 mA x [-0.075,0.075] y [0,0.285]
+fast 12    kept 522 drift_checks 2760 min_margin 0.00015488798 mA x [-0.075,0.075] y [0,0.285]
+fast 13    kept 504 drift_checks 2724 min_margin 0.00018173814 mA x [-0.07,0.07] y [0,0.285]
+fast 14    kept 488 drift_checks 2640 min_margin 1.4972935e-05 mA x [-0.07,0.07] y [0,0.285]
+fast 15    kept 476 drift_checks 2630 min_margin 1.4972935e-05 mA x [-0.07,0.07] y [0,0.285]
+sustained  kept 467 drift_checks 2544 min_margin 0.0010963825 mA x [-0.065,0.07] y [0,0.285]
+fast records 467 a=516/1000 b=116/1000 J [0.686815713,0.796524220] mA
+ports complete box_evals 396503
+PASS local checks
+Identical port receipt. Expected refusal follows.
+selected face 1 from 0.891360478 to 0.891360478 residual 0.003376724
+REFUSED outward drift

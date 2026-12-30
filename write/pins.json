@@ -1,0 +1,18 @@
+{
+ "about": "SHA-256 of the capacity/src files of the companion package sram-hold-charge-certificate and of the PTM 45 nm HP card (v4.0). None of these files is in this package.",
+ "card_sha256": "67416a8a667c8e78398de4fc5500bb76cac63bb632de0cc0d3d5d49747d0a183",
+ "files": {
+  "src/card.cpp": "7fba2d9c3ba8c7c75e9b3bda0c324df0f4229148850f16f0d209ec50f9ccf402",
+  "src/clip.h": "7375a091bb0b8c6cf3cdd49366763ffab51ae9bae5347dec50faa56aa9ddd2e8",
+  "src/column.hpp": "7398cbe3cfa981a9882d668adc5bbd59a162e73a7b827f126f825e1c77899a49",
+  "src/device.h": "8abf1b29367bd355852c3b0666c4ea5452bb084f971628b4352427853a204dbe",
+  "src/enclose.hpp": "0bddb71d32af8a1ef69d1f91bc172fb9e5894ff3ce22cbd040873732e150c26c",
+  "src/exact.py": "33bef7f264718e6334da0b24d9560602ade192ef9ca7f92c5e75e854b5eac001",
+  "src/interval.h": "aeaea7115f7fe68d2779ca42ce5661b41009d39e3b8892d767f815d1d08b3d60",
+  "src/jet.hpp": "16d6d3758c09c94b242c169624983fd4ece62d374ba50e3a0f07bbccaba68e30",
+  "src/law.hpp": "694215a73b1152525b3556b1a443742ce05a2d73fbf4de7fbf0d5b3ea413c6a4",
+  "src/ports.cpp": "a875a8bb0e491d337a9223d6bbc3d8c173d1854ae2473ae142b3e8439dfd2208",
+  "src/replay.py": "6789d0688b9312fc0d6040c9b7030c5469e926a0fafe2dc0f7631987089de9a7",
+  "src/run.py": "6a6e27ecb14d68fa8f4263cc78369711d0aa8b25f49241e6348d56023a17c1a4"
+ }
+}
