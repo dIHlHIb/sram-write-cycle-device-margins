@@ -13,6 +13,8 @@ python3 -B search.py NEW                                # after the device part:
 python3 -B other.py ../margins/data/ports.csv           # half-selected columns with the published read bounds
 ```
 
+For the device command, `COMPANION` is the hold checkout at `180a95b36b5a872a264295ac7b07a98ec20e82cc`. Use the [archived card and checkout instructions](../MODEL.md#companion-versions).
+
 The first two trust the stored coverage and flow summaries. The third regenerates them from the card and compares them byte for byte. The [search log](evidence/search.txt) shows a success at 29 ps with only 20 mV of high-side margin after release. At 28 ps the search does not separate the two bits. That is a failed search, not a lost bit.
 
 A separate lower bound of 2.520 ps applies to the first moment at which both nodes have crossed half supply, starting from the opposite rails with the word line off. Its clock differs from that of the 30 ps.

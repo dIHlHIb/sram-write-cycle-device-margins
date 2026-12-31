@@ -118,9 +118,11 @@ def storage_faces():
         name = line.split(' kept ')[0].strip()
         if name not in speeds: continue      # the fast phases serve only the adverse inputs
         text = line.split(' min_margin ')[1].split()[0]
-        # Eight significant digits are printed. Take off one whole unit of the last.
+        # First round to eight significant digits, then subtract one last unit.
+        measured = Q(text)
+        text = format(float(text), '.8g')
         slack = Q(text)-Q(10)**(Decimal(text).adjusted()-7)
-        assert slack > 0 and name not in seen
+        assert 0 < slack <= measured and name not in seen
         seen.add(name)
         t.add(name, slack, slack+speeds[name]+Q('.005'))
     assert seen == set(speeds)

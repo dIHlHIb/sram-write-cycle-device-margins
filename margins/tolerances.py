@@ -17,7 +17,7 @@ def read(file):
 HERE=Path(__file__).resolve().parent
 PINS={'ports.csv':'dcb7455d2571746913bbc1b5d771e72c5e0f3106e8548617b61194e7dcfc1755',
       'levels.csv':'e60f5f367951013fffb65533a850f53189dad7b0d15422b0e33fc242a4dcea36',
-      'coverage.txt':'3066480c4068d5028c1fbbbc2e0cd3452f70a5586300439afc3d0bd2b5c5f641'}
+      'coverage.txt':'407f9c43cb0334fd14fd25b4f3c1c82e46ad5103583222d3b85397addae24f7a'}
 def supplied(name):
     """A file of the public read package, with its digest pinned."""
     raw=(HERE/'data'/name).read_bytes()
@@ -71,7 +71,13 @@ def ratio(x):
     if x is None:return 'unbounded'
     return str(x)
 def pct(x):
-    return '' if x is None else format(float(100*x),'.10g')
+    if x is None: return ''
+    # Divide integers once, directed down at ten significant digits.
+    from decimal import Decimal, localcontext, ROUND_FLOOR
+    with localcontext() as ctx:
+        ctx.prec, ctx.rounding = 10, ROUND_FLOOR
+        value = format(Decimal(100*x.numerator) / x.denominator, 'f')
+        return value.rstrip('0').rstrip('.') if '.' in value else value
 class Tests:
     """A list of rational inequalities margin - cost * widening > 0 (or >=0)."""
     def __init__(self):
